@@ -53,17 +53,8 @@
 ## 📊 GitHub
 
 <p align="center">
-  <a href="https://github.com/francesc05Cervera">
-    <img src="https://img.shields.io/github/followers/francesc05Cervera?style=for-the-badge&amp;logo=github&amp;label=Follower" alt="Follower su GitHub" />
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=francesc05Cervera&amp;show_icons=true&amp;locale=it" alt="Statistiche GitHub di Francesco" />
-</p>
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=francesc05Cervera&amp;layout=compact&amp;locale=it" alt="Linguaggi più usati nei repository pubblici di Francesco" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=francesc05Cervera&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=58a6ff&include_all_commits=true" alt="Statistiche GitHub di Francesco" />
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=francesc05Cervera&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Linguaggi più usati nei repository pubblici di Francesco" />
 </p>
 
 ## 📫 Contatti
