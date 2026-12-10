@@ -13,6 +13,7 @@
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
   <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black"/>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 </p>
 
 <p align="center">
@@ -42,6 +43,7 @@
 - **Forza 4**: Simulatore del gioco Forza 4. Ho sviluppato un server in C che gestisce in modo efficiente la partita. La comunicazione tra client e server avviene mediante una Socket.
 - **MeteoApp**: Web App sviluppata con HTML, CSS e JS puri, senza framework, che, grazie alle API di OpenMeteo, mostra in modo semplice e intuitivo le previsioni meteo
 - **UninaSwap**: Desktop app progettata per consentire agli studenti di mettere in vendita/scambio/regalo propri oggetti personali. Progetto accademico per l'insegnamento di Object Orientation
+- **Libreria di Funzioni**: Libreria di funzioni su strutture dati: Vector, List, Set, Heap (basato sui Vector) e Priority Queue (basate su Heap). Progetto accademico per l'insegnamento di LASD. 
 - **E3E-TestAnalyzer**: Tool di analisi di repository software per studiare l'abbandono di test E2E/Performance. Progetto di tirocinio per la Tesi di Laurea Triennale in Informatica. **in corso** 
 
 ## 📊 GitHub
