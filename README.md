@@ -51,8 +51,19 @@
 - [**E2EGit-TestAnalyzer**](https://github.com/squidslab/E2EGit-TestAnalyzer): tool di analisi di repository software per studiare l'abbandono dei test E2E e di performance. Tirocinio per la Tesi di Laurea Triennale in Informatica. 🚧
 
 ## 📊 GitHub
+
 <p align="center">
-  <img src="https://img.shields.io/github/followers/francesc05Cervera?style=for-the-badge&logo=github&label=Followers"/>
+  <a href="https://github.com/francesc05Cervera">
+    <img src="https://img.shields.io/github/followers/francesc05Cervera?style=for-the-badge&amp;logo=github&amp;label=Follower" alt="Follower su GitHub" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=francesc05Cervera&amp;show_icons=true&amp;locale=it" alt="Statistiche GitHub di Francesco" />
+</p>
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=francesc05Cervera&amp;layout=compact&amp;locale=it" alt="Linguaggi più usati nei repository pubblici di Francesco" />
 </p>
 
 ## 📫 Contatti
