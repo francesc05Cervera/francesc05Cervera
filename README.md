@@ -47,7 +47,7 @@
 - **Libreria di Funzioni**: implementazione di strutture dati (Vector, List, Set, Heap e Priority Queue basata su Heap). *Laboratorio di Algoritmi e Strutture Dati*
 - **Forza 4**: simulatore del gioco con server in C che gestisce la partita, e comunicazione client-server tramite socket. 
 
-## 🔬 Tesi in corso
+## 🔬 Tesi Triennale
 - [**E2EGit-TestAnalyzer**](https://github.com/squidslab/E2EGit-TestAnalyzer): tool di analisi di repository software per studiare l'abbandono dei test E2E e di performance. Tirocinio per la Tesi di Laurea Triennale in Informatica. 🚧
 
 ## 📊 GitHub
