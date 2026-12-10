@@ -33,23 +33,26 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
 
-## 🚀 Progetti
-- **PasswordManager**: Password Manager semplice e sicuro! Con Backend protetto da JWT e front end Android e Web App. Esiste anche una versione monolitica 
-- **AutoTrack**: Android App per la gestione delle spese dei propri veicoli
-- **MoneyBoard**: App per la gestione delle proprie finanze liquide. Backend protetto da JWT e front end con Desktop App e Web App. Esiste anche una versione monolitica. 
-- **FantAsta!**: Tool di gestione delle aste di un fantacalcio. Backend protetto da JWT e front end Web App Single Page Application
-- **BugBoard26**: Tool di supporto agli sviluppatori per gestire le segnalazioni aperte su progetti software in corso. Progetto Accademico per l'insegnamento di Ingegneria del Sowftware
-- **RegexRiddle**: Mini Gioco per esercitarsi con le REGEX (RegularExpression). Ha un Backend protetto da JWT e un frontend Single Page Application. Progetto accademico per l'insegnamento di Tecnologie Web
-- **Forza 4**: Simulatore del gioco Forza 4. Ho sviluppato un server in C che gestisce in modo efficiente la partita. La comunicazione tra client e server avviene mediante una Socket.
-- **MeteoApp**: Web App sviluppata con HTML, CSS e JS puri, senza framework, che, grazie alle API di OpenMeteo, mostra in modo semplice e intuitivo le previsioni meteo
-- **UninaSwap**: Desktop app progettata per consentire agli studenti di mettere in vendita/scambio/regalo propri oggetti personali. Progetto accademico per l'insegnamento di Object Orientation
-- **Libreria di Funzioni**: Libreria di funzioni su strutture dati: Vector, List, Set, Heap (basato sui Vector) e Priority Queue (basate su Heap). Progetto accademico per l'insegnamento di LASD. 
-- **E3E-TestAnalyzer**: Tool di analisi di repository software per studiare l'abbandono di test E2E/Performance. Progetto di tirocinio per la Tesi di Laurea Triennale in Informatica. **in corso** 
+## 🚀 Progetti personali
+- [**PasswordManager**](https://github.com/francesc05Cervera/PasswordManager): password manager semplice e sicuro, con backend protetto da JWT e frontend Android e Web App. Disponibile anche in versione monolitica.
+- [**MoneyBoard**](https://github.com/francesc05Cervera/MoneyBoard): gestione delle proprie finanze liquide, con backend protetto da JWT e frontend Desktop e Web App. Disponibile anche in versione monolitica.
+- **FantAsta!**: gestione delle aste di un fantacalcio, con backend protetto da JWT e Web App Single Page Application.
+- **AutoTrack**: app Android per la gestione delle spese dei propri veicoli.
+- **MeteoApp**: web app in HTML, CSS e JavaScript puri, senza framework, che mostra le previsioni meteo tramite le API di OpenMeteo.
+
+## 🎓 Progetti accademici
+- **BugBoard26**: tool per gestire le segnalazioni aperte sui progetti software in corso. *Ingegneria del Software*
+- **RegexRiddle**: mini gioco per esercitarsi con le espressioni regolari, con backend protetto da JWT e frontend SPA. *Tecnologie Web*
+- **UninaSwap**: desktop app per mettere in vendita, scambiare o regalare oggetti tra studenti. *Object Orientation*
+- **Libreria di Funzioni**: implementazione di strutture dati (Vector, List, Set, Heap e Priority Queue basata su Heap). *Laboratorio di Algoritmi e Strutture Dati*
+- **Forza 4**: simulatore del gioco con server in C che gestisce la partita, e comunicazione client-server tramite socket. 
+
+## 🔬 Tesi in corso
+- [**E2EGit-TestAnalyzer**](https://github.com/squidslab/E2EGit-TestAnalyzer): tool di analisi di repository software per studiare l'abbandono dei test E2E e di performance. Tirocinio per la Tesi di Laurea Triennale in Informatica. 🚧
 
 ## 📊 GitHub
 <p align="center">
   <img src="https://img.shields.io/github/followers/francesc05Cervera?style=for-the-badge&logo=github&label=Followers"/>
-  <img src="https://img.shields.io/github/stars/francesc05Cervera?style=for-the-badge&logo=github&label=Stars"/>
 </p>
 
 ## 📫 Contatti
