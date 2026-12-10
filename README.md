@@ -32,16 +32,21 @@
 </p>
 
 ## 🚀 Progetti
-- **KeyVault**: password manager con app Android e backend dedicato
-- **AutoTrack**: gestione spese e veicoli
-- **Ritrovo**: app Android
-- **MoneyBoard**: gestione finanze
+- **PasswordManager**: Password Manager semplice e sicuro! Con Backend protetto da JWT e front end Android e Web App. Esiste anche una versione monolitica 
+- **AutoTrack**: Android App per la gestione delle spese dei propri veicoli
+- **MoneyBoard**: App per la gestione delle proprie finanze liquide. Backend protetto da JWT e front end con Desktop App e Web App. Esiste anche una versione monolitica. 
+- **FantAsta!**: Tool di gestione delle aste di un fantacalcio. Backend protetto da JWT e front end Web App Single Page Application
+- **BugBoard26**: Tool di supporto agli sviluppatori per gestire le segnalazioni aperte su progetti software in corso. Progetto Accademico per l'insegnamento di Ingegneria del Sowftware
+- **RegexRiddle**: Mini Gioco per esercitarsi con le REGEX (RegularExpression). Ha un Backend protetto da JWT e un frontend Single Page Application. Progetto accademico per l'insegnamento di Tecnologie Web
+- **Forza 4**: Simulatore del gioco Forza 4. Ho sviluppato un server in C che gestisce in modo efficiente la partita. La comunicazione tra client e server avviene mediante una Socket.
+- **MeteoApp**: Web App sviluppata con HTML, CSS e JS puri, senza framework, che, grazie alle API di OpenMeteo, mostra in modo semplice e intuitivo le previsioni meteo
+- **UninaSwap**: Desktop app progettata per consentire agli studenti di mettere in vendita/scambio/regalo propri oggetti personali. Progetto accademico per l'insegnamento di Object Orientation
+- **E3E-TestAnalyzer**: Tool di analisi di repository software per studiare l'abbandono di test E2E/Performance. Progetto di tirocinio per la Tesi di Laurea Triennale in Informatica. **in corso** 
 
 ## 📊 GitHub
 <p align="center">
   <img src="https://img.shields.io/github/followers/francesc05Cervera?style=for-the-badge&logo=github&label=Followers"/>
   <img src="https://img.shields.io/github/stars/francesc05Cervera?style=for-the-badge&logo=github&label=Stars"/>
-  <img src="https://img.shields.io/github/commit-activity/y/francesc05Cervera/MoneyBoard?style=for-the-badge&logo=git&label=Commit%20MoneyBoard"/>
 </p>
 
 ## 📫 Contatti
