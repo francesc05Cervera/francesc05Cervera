@@ -34,8 +34,8 @@
 </p>
 
 ## 🚀 Progetti personali
-- [**PasswordManager**](https://github.com/francesc05Cervera/PasswordManager): password manager semplice e sicuro, con backend protetto da JWT e frontend Android e Web App. Disponibile anche in versione monolitica.
-- [**MoneyBoard**](https://github.com/francesc05Cervera/MoneyBoard): gestione delle proprie finanze liquide, con backend protetto da JWT e frontend Desktop e Web App. Disponibile anche in versione monolitica.
+- **PasswordManager**: password manager semplice e sicuro, con backend protetto da JWT e frontend Android e Web App. Disponibile anche in versione monolitica.
+- **MoneyBoard**: gestione delle proprie finanze liquide, con backend protetto da JWT e frontend Desktop e Web App. Disponibile anche in versione monolitica.
 - **FantAsta!**: gestione delle aste di un fantacalcio, con backend protetto da JWT e Web App Single Page Application.
 - **AutoTrack**: app Android per la gestione delle spese dei propri veicoli.
 - **MeteoApp**: web app in HTML, CSS e JavaScript puri, senza framework, che mostra le previsioni meteo tramite le API di OpenMeteo.
