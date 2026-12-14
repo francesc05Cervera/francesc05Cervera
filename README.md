@@ -57,6 +57,10 @@
   <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=francesc05Cervera&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Linguaggi più usati nei repository pubblici di Francesco" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=francesc05Cervera&bg_color=0d1117&color=58a6ff&line=58a6ff&point=ffffff&area=true&area_color=58a6ff&hide_border=true&radius=10" alt="Grafico attività GitHub di Francesco" width="100%" />
+</p>
+
 ## 📫 Contatti
 <p align="center">
   <a href="https://francesco-cervera.onrender.com/"><img src="https://img.shields.io/badge/Sito_web-Francesco_Cervera-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
