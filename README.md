@@ -5,7 +5,8 @@
 </p>
 
 ## 💼 Esperienze Lavorative
-- **Febbraio-Marzo 2026** - *Gruppo Fire Titanium (DOCET S.R.L.)*: Operatore Call Center Outbound settore Luce e Gas 
+- **Febbraio-Marzo 2026** - *Gruppo Fire Titanium (DOCET S.R.L.)*: Operatore Call Center Outbound settore Luce e Gas
+- **Novembre 2026 - Attuale** - *SQuIDS Lab - Università degli Studi di Napoli Federico II*: Studente Tirocinante
 
 
 ## 🧰 Stack
