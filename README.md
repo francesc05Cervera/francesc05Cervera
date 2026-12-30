@@ -4,6 +4,10 @@
   Costruisco applicazioni complete: dal database all'interfaccia
 </p>
 
+## 💼 Esperienze Lavorative
+- **Febbraio-Marzo 2026** - *Gruppo Fire Titanium (DOCET S.R.L.)*: Operatore Call Center Outbound settore Luce e Gas 
+
+
 ## 🧰 Stack
 
 <p align="center">
@@ -45,7 +49,8 @@
 - **RegexRiddle**: mini gioco per esercitarsi con le espressioni regolari, con backend protetto da JWT e frontend SPA. *Tecnologie Web*
 - **UninaSwap**: desktop app per mettere in vendita, scambiare o regalare oggetti tra studenti. *Object Orientation*
 - **Libreria di Funzioni**: implementazione di strutture dati (Vector, List, Set, Heap e Priority Queue basata su Heap). *Laboratorio di Algoritmi e Strutture Dati*
-- **Forza 4**: simulatore del gioco con server in C che gestisce la partita, e comunicazione client-server tramite socket. 
+- **Forza 4**: simulatore del gioco con server in C che gestisce la partita, e comunicazione client-server tramite socket.
+
 
 ## 🔬 Tesi Triennale
 - [**E2EGit-TestAnalyzer**](https://github.com/squidslab/E2EGit-TestAnalyzer): tool di analisi di repository software per studiare l'abbandono dei test E2E e di performance. Tirocinio per la Tesi di Laurea Triennale in Informatica. 🚧
