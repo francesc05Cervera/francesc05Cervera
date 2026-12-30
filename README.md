@@ -4,11 +4,6 @@
   Costruisco applicazioni complete: dal database all'interfaccia
 </p>
 
-## 💼 Esperienze Lavorative
-- **Febbraio-Marzo 2026** - *Gruppo Fire Titanium (DOCET S.R.L.)*: Operatore Call Center Outbound settore Luce e Gas
-- **Novembre 2026 - Attuale** - *SQuIDS Lab - Università degli Studi di Napoli Federico II*: Studente Tirocinante
-
-
 ## 🧰 Stack
 
 <p align="center">
@@ -37,6 +32,11 @@
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white"/>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 </p>
+
+## 💼 Esperienze Lavorative
+- **Febbraio-Marzo 2026** - *Gruppo Fire Titanium (DOCET S.R.L.)*: Operatore Call Center Outbound settore Luce e Gas
+- **Novembre 2026 - Attuale** - *SQuIDS Lab - Università degli Studi di Napoli Federico II*: Studente Tirocinante
+
 
 ## 🚀 Progetti personali
 - **PasswordManager**: password manager semplice e sicuro, con backend protetto da JWT e frontend Android e Web App. Disponibile anche in versione monolitica.
