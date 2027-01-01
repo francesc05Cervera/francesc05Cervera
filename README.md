@@ -52,6 +52,9 @@
 - **Libreria di Funzioni**: implementazione di strutture dati (Vector, List, Set, Heap e Priority Queue basata su Heap). *Laboratorio di Algoritmi e Strutture Dati*
 - **Forza 4**: simulatore del gioco con server in C che gestisce la partita, e comunicazione client-server tramite socket.
 
+## 👨‍💻 Software Prodotti su Richiesta
+- **CB-Barber**: App multi piattaforma per una Barberia. Consente ai clienti di prenotare un servizio presso il salone e consente ai barbieri di avere tutti gli appuntamenti del giorno ordinati e in un unico posto. *al momento la repository è privata*
+
 
 ## 🔬 Tesi Triennale
 - [**E2EGit-TestAnalyzer**](https://github.com/squidslab/E2EGit-TestAnalyzer): tool di analisi di repository software per studiare l'abbandono dei test E2E e di performance. Tirocinio per la Tesi di Laurea Triennale in Informatica. 🚧
